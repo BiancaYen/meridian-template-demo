@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — Meridian</title>
+  <meta name="description" content="Simple, transparent pricing. Start free and scale as your team grows." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">M</span> Meridian</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+          <span class="icon-moon">☾</span><span class="icon-sun">☀</span>
+        </button>
+        <a class="btn btn-primary" href="#plans">Get started</a>
+        <button class="nav-burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Pricing</span>
+        <h1>Pay for what you use.<br />Nothing more.</h1>
+        <p>Every plan starts with a free 14-day trial of Pro. No credit card required, no surprises on your invoice.</p>
+      </div>
+    </section>
+
+    <section id="plans" style="padding-top: 0;">
+      <div class="container">
+        <div class="billing-toggle">
+          <span>Monthly</span>
+          <button class="switch" data-billing-switch role="switch" aria-checked="false" aria-label="Toggle annual billing"></button>
+          <span>Annual <span class="save-tag">Save 20%</span></span>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="plan">
+            <div>
+              <h3>Starter</h3>
+              <p class="plan-desc">For individuals and side projects getting off the ground.</p>
+            </div>
+            <div class="plan-price">$0 <small>/mo</small></div>
+            <ul>
+              <li>Up to 3 projects</li>
+              <li>2 team members</li>
+              <li>Core integrations</li>
+              <li>7-day activity history</li>
+              <li>Community support</li>
+            </ul>
+            <a class="btn btn-ghost" href="contact.html">Start for free</a>
+          </div>
+
+          <div class="plan featured">
+            <span class="plan-tag">Most popular</span>
+            <div>
+              <h3>Pro</h3>
+              <p class="plan-desc">For growing teams that need power without complexity.</p>
+            </div>
+            <div class="plan-price" data-monthly="19" data-annual="15">$19 <small data-billing-period>/mo</small></div>
+            <ul>
+              <li>Unlimited projects</li>
+              <li>Unlimited team members</li>
+              <li>All 80+ integrations</li>
+              <li>Real-time analytics</li>
+              <li>Unlimited history</li>
+              <li>Priority email support</li>
+            </ul>
+            <a class="btn btn-primary" href="contact.html">Start free trial</a>
+          </div>
+
+          <div class="plan">
+            <div>
+              <h3>Enterprise</h3>
+              <p class="plan-desc">For organizations with advanced security and scale needs.</p>
+            </div>
+            <div class="plan-price">Custom</div>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>SAML SSO &amp; SCIM</li>
+              <li>Audit logs &amp; data residency</li>
+              <li>Dedicated success manager</li>
+              <li>99.99% uptime SLA</li>
+            </ul>
+            <a class="btn btn-ghost" href="contact.html">Talk to sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <h2>Compare plans</h2>
+        </div>
+        <div class="compare-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Starter</th>
+                <th>Pro</th>
+                <th>Enterprise</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Projects</td><td>3</td><td>Unlimited</td><td>Unlimited</td></tr>
+              <tr><td>Team members</td><td>2</td><td>Unlimited</td><td>Unlimited</td></tr>
+              <tr><td>Integrations</td><td>Core</td><td>All 80+</td><td>All 80+ &amp; custom</td></tr>
+              <tr><td>Real-time analytics</td><td>—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Activity history</td><td>7 days</td><td>Unlimited</td><td>Unlimited</td></tr>
+              <tr><td>SAML SSO &amp; SCIM</td><td>—</td><td>—</td><td class="yes">✓</td></tr>
+              <tr><td>Audit logs</td><td>—</td><td>—</td><td class="yes">✓</td></tr>
+              <tr><td>Uptime SLA</td><td>—</td><td>—</td><td>99.99%</td></tr>
+              <tr><td>Support</td><td>Community</td><td>Priority email</td><td>Dedicated manager</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <h2>Billing questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>What counts as an active member?</summary>
+            <p>Anyone who signs in during a billing period. Viewers and guests are always free, and inactive seats are automatically credited on your next invoice.</p>
+          </details>
+          <details>
+            <summary>Can I switch between monthly and annual billing?</summary>
+            <p>Anytime. Switching to annual applies immediately with a prorated credit; switching to monthly takes effect at your next renewal.</p>
+          </details>
+          <details>
+            <summary>Do you offer discounts for startups or nonprofits?</summary>
+            <p>Yes — eligible startups get 50% off Pro for their first year, and registered nonprofits and educational institutions get 30% off any plan.</p>
+          </details>
+          <details>
+            <summary>What payment methods do you accept?</summary>
+            <p>All major credit cards on every plan. Enterprise customers can also pay by invoice with NET-30 terms.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Try Pro free for 14 days</h2>
+          <p>Full access, no credit card, cancel in one click. See why teams stay.</p>
+          <a class="btn btn-primary btn-lg" href="contact.html">Start your free trial</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><span class="brand-mark">M</span> Meridian</a>
+          <p class="footer-tagline">One place to plan, build, and launch — for teams that ship.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="index.html#pricing">Plans</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Meridian, Inc. All rights reserved.</span>
+        <span>Built with the Meridian template</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
